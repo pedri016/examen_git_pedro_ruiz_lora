@@ -1,10 +1,11 @@
-a8e91a0 HEAD@{0}: checkout: moving from feature/registro to main
-03c69dc HEAD@{1}: commit: cambios finales
-4028833 HEAD@{2}: commit: solucion registros final
-1fcc495 HEAD@{3}: commit (merge): solucion registros
-ab5a1b0 HEAD@{4}: commit: modulo de registros
-a8e91a0 HEAD@{5}: checkout: moving from feature/metricas to feature/registro
-8495eaf HEAD@{6}: commit: modulo de metricas
-a8e91a0 HEAD@{7}: checkout: moving from main to feature/metricas
-a8e91a0 HEAD@{8}: checkout: moving from inicio_produccion_old to main
-a8e91a0 HEAD@{9}: clone: from github.com:dmjProfesor/pruebaGit26.git
+a8e91a0 HEAD@{0}: checkout: moving from main to archivo
+a8e91a0 HEAD@{1}: checkout: moving from feature/registro to main
+03c69dc HEAD@{2}: commit: cambios finales
+4028833 HEAD@{3}: commit: solucion registros final
+1fcc495 HEAD@{4}: commit (merge): solucion registros
+ab5a1b0 HEAD@{5}: commit: modulo de registros
+a8e91a0 HEAD@{6}: checkout: moving from feature/metricas to feature/registro
+8495eaf HEAD@{7}: commit: modulo de metricas
+a8e91a0 HEAD@{8}: checkout: moving from main to feature/metricas
+a8e91a0 HEAD@{9}: checkout: moving from inicio_produccion_old to main
+a8e91a0 HEAD@{10}: clone: from github.com:dmjProfesor/pruebaGit26.git
